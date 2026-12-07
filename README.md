@@ -47,8 +47,13 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="1560" height="768" alt="Screenshot 2026-12-07 133139" src="https://github.com/user-attachments/assets/a985e190-7651-47c5-a8d0-c47c2cf68211" />
+<img width="1568" height="734" alt="Screenshot 2026-12-07 133200" src="https://github.com/user-attachments/assets/5734f581-18db-403b-94b2-5071bd4967d6" />
+<img width="1558" height="717" alt="Screenshot 2026-12-07 133212" src="https://github.com/user-attachments/assets/9b121a61-0aa8-4a18-a25e-fa1726968b9d" />
+
+
+### Name:Jershilin Mahiba.J
+### Register Number:26009503
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
